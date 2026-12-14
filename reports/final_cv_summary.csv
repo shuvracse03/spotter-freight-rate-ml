@@ -1,0 +1,29 @@
+split,model,subset,MAE,RMSE,MAPE,MedAPE,WAPE,R2
+temporal (3 forward folds),B0 global rate/mile x distance,all,249.206,676.895,11.564,8.044,10.347,0.802
+temporal (3 forward folds),B0 global rate/mile x distance,clean,197.516,276.736,9.373,7.918,8.311,0.959
+temporal (3 forward folds),B1 equipment x distance-bucket rate/mile,all,156.066,644.546,6.671,4.058,6.459,0.82
+temporal (3 forward folds),B1 equipment x distance-bucket rate/mile,clean,102.825,139.795,4.385,4.005,4.305,0.989
+temporal (3 forward folds),"B2 Huber log-linear (distance, weight, market_index, equipment)",all,135.064,638.451,5.855,3.241,5.608,0.824
+temporal (3 forward folds),"B2 Huber log-linear (distance, weight, market_index, equipment)",clean,81.496,110.08,3.566,3.194,3.43,0.993
+temporal (3 forward folds),"GBM direct (LightGBM, market_index per load)",all,125.585,636.276,5.294,2.741,5.216,0.825
+temporal (3 forward folds),"GBM direct (LightGBM, market_index per load)",clean,71.947,99.158,3.003,2.709,3.03,0.994
+temporal (3 forward folds),Day-effect LightGBM (final),all,105.883,629.93,4.504,1.852,4.39,0.829
+temporal (3 forward folds),Day-effect LightGBM (final),clean,52.016,76.158,2.161,1.824,2.184,0.997
+"unseen-city, shuffled in time (8 folds)",B1 equipment x distance-bucket rate/mile,all,142.93,605.501,6.507,3.598,6.039,0.829
+"unseen-city, shuffled in time (8 folds)",B1 equipment x distance-bucket rate/mile,clean,93.152,129.824,4.157,3.539,3.978,0.99
+"unseen-city, shuffled in time (8 folds)","B2 Huber log-linear (distance, weight, market_index, equipment)",all,118.168,598.687,5.48,2.707,4.995,0.832
+"unseen-city, shuffled in time (8 folds)","B2 Huber log-linear (distance, weight, market_index, equipment)",clean,68.074,93.545,3.127,2.661,2.908,0.995
+"unseen-city, shuffled in time (8 folds)","GBM direct (LightGBM, market_index per load)",all,104.251,596.074,4.665,2.001,4.404,0.834
+"unseen-city, shuffled in time (8 folds)","GBM direct (LightGBM, market_index per load)",clean,54.018,77.986,2.309,1.969,2.304,0.997
+"unseen-city, shuffled in time (8 folds)",Day-effect LightGBM (final),all,123.036,596.645,5.57,2.758,5.197,0.833
+"unseen-city, shuffled in time (8 folds)",Day-effect LightGBM (final),clean,73.084,103.785,3.168,2.711,3.118,0.994
+unseen-city + forward in time (8 folds),B1 equipment x distance-bucket rate/mile,all,133.65,634.902,6.045,3.131,5.615,0.819
+unseen-city + forward in time (8 folds),B1 equipment x distance-bucket rate/mile,clean,78.043,106.516,3.551,3.083,3.327,0.994
+unseen-city + forward in time (8 folds),"B2 Huber log-linear (distance, weight, market_index, equipment)",all,163.031,647.321,7.041,4.468,6.851,0.812
+unseen-city + forward in time (8 folds),"B2 Huber log-linear (distance, weight, market_index, equipment)",clean,107.947,142.028,4.672,4.399,4.604,0.989
+unseen-city + forward in time (8 folds),"GBM direct (LightGBM, market_index per load)",all,160.717,645.83,6.814,4.334,6.741,0.813
+unseen-city + forward in time (8 folds),"GBM direct (LightGBM, market_index per load)",clean,105.67,137.139,4.448,4.296,4.493,0.99
+unseen-city + forward in time (8 folds),Day-effect LightGBM (final),all,110.228,631.78,4.815,2.046,4.624,0.821
+unseen-city + forward in time (8 folds),Day-effect LightGBM (final),clean,54.445,78.119,2.357,2.012,2.315,0.997
+random 5-fold (negative example),"GBM direct (LightGBM, market_index per load)",all,102.187,591.569,4.597,1.925,4.305,0.841
+random 5-fold (negative example),"GBM direct (LightGBM, market_index per load)",clean,52.22,75.852,2.222,1.893,2.225,0.997

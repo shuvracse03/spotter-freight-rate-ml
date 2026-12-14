@@ -1,0 +1,19 @@
+split,model,subset,MAE,RMSE,MAPE,MedAPE,WAPE,R2
+temporal,B0 global rate/mile x distance,all,249.206,676.895,11.564,8.044,10.347,0.802
+temporal,B0 global rate/mile x distance,clean,197.516,276.736,9.373,7.918,8.311,0.959
+temporal,B1 equipment x distance-bucket rate/mile,all,156.066,644.546,6.671,4.058,6.459,0.82
+temporal,B1 equipment x distance-bucket rate/mile,clean,102.825,139.795,4.385,4.005,4.305,0.989
+temporal,"B2 Huber log-linear (distance, weight, market_index, equipment)",all,135.064,638.451,5.855,3.241,5.608,0.824
+temporal,"B2 Huber log-linear (distance, weight, market_index, equipment)",clean,81.496,110.08,3.566,3.194,3.43,0.993
+unseen_city,B0 global rate/mile x distance,all,262.534,661.412,11.676,8.236,11.035,0.796
+unseen_city,B0 global rate/mile x distance,clean,214.661,313.019,9.457,8.111,9.113,0.945
+unseen_city,B1 equipment x distance-bucket rate/mile,all,142.93,605.501,6.507,3.598,6.039,0.829
+unseen_city,B1 equipment x distance-bucket rate/mile,clean,93.152,129.824,4.157,3.539,3.978,0.99
+unseen_city,"B2 Huber log-linear (distance, weight, market_index, equipment)",all,118.168,598.687,5.48,2.707,4.995,0.832
+unseen_city,"B2 Huber log-linear (distance, weight, market_index, equipment)",clean,68.074,93.545,3.127,2.661,2.908,0.995
+random (negative example),B0 global rate/mile x distance,all,261.122,658.445,11.643,8.191,11.0,0.804
+random (negative example),B0 global rate/mile x distance,clean,213.484,315.076,9.407,8.067,9.095,0.946
+random (negative example),B1 equipment x distance-bucket rate/mile,all,141.777,601.166,6.464,3.561,5.972,0.836
+random (negative example),B1 equipment x distance-bucket rate/mile,clean,92.29,129.215,4.099,3.491,3.932,0.991
+random (negative example),"B2 Huber log-linear (distance, weight, market_index, equipment)",all,117.187,594.374,5.45,2.65,4.937,0.84
+random (negative example),"B2 Huber log-linear (distance, weight, market_index, equipment)",clean,67.372,93.192,3.077,2.61,2.87,0.995

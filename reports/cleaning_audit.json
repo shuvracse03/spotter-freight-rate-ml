@@ -1,0 +1,42 @@
+{
+  "train_feature_cleaning": {
+    "weight_negative_abs": 292,
+    "weight_missing": 300,
+    "weight_fill_value": 31496.0,
+    "market_index_missing": 374,
+    "market_index_unfilled_after_repair": 0
+  },
+  "validation_feature_cleaning": {
+    "weight_negative_abs": 145,
+    "weight_missing": 165,
+    "weight_fill_value": 31496.0,
+    "market_index_missing": 249,
+    "market_index_unfilled_after_repair": 0
+  },
+  "label_noise_flagged_train_rows": 677,
+  "label_noise_share": 0.0141,
+  "rows_in_vs_out": {
+    "train": [
+      48000,
+      48000
+    ],
+    "validation": [
+      12000,
+      12000
+    ]
+  },
+  "nan_after_cleaning": {
+    "train": 0,
+    "validation": 0
+  },
+  "weight_range_after": {
+    "train": [
+      5000.0,
+      47500.0
+    ],
+    "validation": [
+      5000.0,
+      47500.0
+    ]
+  }
+}
